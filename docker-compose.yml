@@ -38,6 +38,7 @@ services:
     depends_on:
       - keycloak
     environment:
+      AUTH_MOCK: ${AUTH_MOCK:-0}
       KEYCLOAK_ISSUER: http://keycloak:8080/realms/auction
       KEYCLOAK_JWKS_URL: http://keycloak:8080/realms/auction/protocol/openid-connect/certs
       KEYCLOAK_AUDIENCE: auction-client
